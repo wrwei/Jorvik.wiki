@@ -1,7 +1,7 @@
 Welcome to the Jorvik wiki!
 
 ## What is Jorvik
-Jorvik is an eclipse based to which generates a full fledge UML profile editor in Papyrus based on annotated ecore metamodels.
+Jorvik is an eclipse based tool which generates a UML profile editor in Papyrus based on annotated ecore metamodels.
 
 Jorvik is developed at the University of York, led by:
 
