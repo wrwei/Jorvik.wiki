@@ -1,3 +1,6 @@
+Default:
+
+
 The principle of separation of concerns is widely used in engineering, to address the ever growing complexity of system designs. This principle has led to the development of domain specific modelling languages (DSML). Those DSMLs provide constructs that are directly aligned with the concepts of the domain in question. 
 
 The Object Management Group (OMG) is one of the principal international organisations promoting standards supporting the usage of model-based software and systems development. The Unified Modelling Language (UML) standard is the most representative of these and has had definitively significant successes in the software industry as well as in other domains, such as IT and financial systems. UML was designed as a general-purpose modelling language as well as a foundation for deriving different domain-specific languages, mainly through a mechanism called UML profiling.
@@ -8,6 +11,9 @@ A stereotype is defined either as an extension of a UML base metaclass or as a s
 
 
 Read more about UML profile in [1].
+
+
+Essential: 
 
 
 [1]. https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf
