@@ -10,5 +10,5 @@ Then your own style:
 [Task 4](https://github.com/wrwei/Jorvik/wiki/CSS-file)  
 Then your Creation Command Class:   
 [Task 5](https://github.com/wrwei/Jorvik/wiki/Creation-Command)  
-Well done, good to see that you have not given up:  
+Well done, good to see that you have not given up, it's time to define your architecture:  
 [Task 6](https://github.com/wrwei/Jorvik/wiki/Architecture-Model)
