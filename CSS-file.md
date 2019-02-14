@@ -10,42 +10,42 @@ CSS for Papyrus did not change, there is a very detailed tutorial in [1].
 
 Example CSS provided below: 
 
-[appliedStereotypes~=Web], 
-[appliedStereotypes~=Webpage], 
-[appliedStereotypes~=Category], 
-[appliedStereotypes~=Article] { 
-	displayName:true;
-	elementIcon:false;
-	isNameWrap: true;
-	bold:true;
-	transparency:100;
-	followSVGSymbol:true;
-	displayIcon:false;
-}
+`[appliedStereotypes~=Web], `  
+`[appliedStereotypes~=Webpage], `  
+`[appliedStereotypes~=Category], `  
+`[appliedStereotypes~=Article] { `  
+	`displayName:true;`  
+	`elementIcon:false;`  
+	`isNameWrap: true;`  
+	`bold:true;`  
+	`transparency:100;`  
+	`followSVGSymbol:true;`  
+	`displayIcon:false;`  
+`}`  
 
-/* Hide compartment for all elements - just show the name and related icon. */
-Compartment {
-    visible:false;
-}
+`/* Hide compartment for all elements - just show the name and related icon. */`  
+`Compartment {`  
+    `visible:false;`  
+`}`  
 
-/* Show symbol compartment so that text is "pushed" to upper boundary of element. */
-Compartment[kind="symbol"]  {
-    visible:true;
-}
+`/* Show symbol compartment so that text is "pushed" to upper boundary of element. */`  
+`Compartment[kind="symbol"]  {`  
+    `visible:true;`  
+`}`  
 
-/* Default settings for "Symbol" shapes. */
-*.Symbol {
-	transparency:100;
-	followSVGSymbol:true;
-	displayIcon:false;
-}
+`/* Default settings for "Symbol" shapes. */`  
+`*.Symbol {`  
+	`transparency:100;`  
+	`followSVGSymbol:true;`  
+	`displayIcon:false;`  
+`}`  
 
-/* Turn on "floating label" for "Symbol" shapes. */
-*.Symbol > Label {
-	visible:true;
-}
+`/* Turn on "floating label" for "Symbol" shapes. */`  
+`*.Symbol > Label {`  
+	`visible:true;`  
+`}`  
 
-/* Turn off "stereotype label" for "Symbol" shapes. */
-*.Symbol > Label[type=StereotypeLabel] {
-	visible:false;
-}
+`/* Turn off "stereotype label" for "Symbol" shapes. */`  
+`*.Symbol > Label[type=StereotypeLabel] {`  
+	`visible:false;`  
+`}`  
