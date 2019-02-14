@@ -5,9 +5,9 @@ Let's start with UML Profile:
 Then move on to Element Types Configuration:   
 [Task 2](https://github.com/wrwei/Jorvik/wiki/Element-Types-Configuration)  
 Then define your own palette:  
-[Task 3](https://github.com/wrwei/Jorvik/wiki/Palette-Configuration)
+[Task 3](https://github.com/wrwei/Jorvik/wiki/Palette-Configuration)  
 Then your own style:  
-[Task 4](https://github.com/wrwei/Jorvik/wiki/CSS-file)
+[Task 4](https://github.com/wrwei/Jorvik/wiki/CSS-file)  
 Then your Creation Command Class:   
 [Task 5](https://github.com/wrwei/Jorvik/wiki/Creation-Command)  
 Well done, good to see that you have not given up:  
