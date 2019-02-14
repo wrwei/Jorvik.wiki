@@ -27,6 +27,19 @@ In order to create an UML profile for the Webpage metamode, the participants nee
 
 Essential: 
 
+To create the Webpage UML Profile:
+1). Metamodel elements Web, Webpage, Category and Article can be identified as extensions of UML::Class, whereas references: +pages (of Web), +article (of Category) and +category (of Webpage) can be identified as extensions of UML::Associations.  
+2). Therefore, import the Class meta-class and the Association meta-class in your profile diagram.  
+3). Create Stereotypes and name them Web, Webpage, Category and Article using the "Stereotype" creation tool in the palette, then create associations among these elements in accordance to the references defined in the ecore metamodel. Then, use the "Extension" connection tool from the palette to link these Stereotypes to the Class meta-class you imported in step 2).   
+4). Create Stereotypes pages, article and category (in lower cases) using the "Stereotype" creation tool in the palette, then use the "Extension" connection tool from the palette to link these Stereotypes to the Association meta-class you imported in step 2).  
+5). You'll have to define your own OCL constraints, but here's an example for you to use as an example, for the 'pages' reference;
+
+**checkEndTypes:**  
+`let source = self.base_Association.endType->selectByKind(UML::Class), target = self.base_Association.endType->selectByKind(UML::Class) in source->exists(c|c.extension_Web->notEmpty()) and target->exists(c|c.extension_Webpage -> notEmpty())`  
+
+**checkNavigability:**  
+`let memberEnds = self.base_Association.memberEnd in let WebpageEnd = memberEnds->select(type.oclIsKindOf(UML::Class) and type.oclAsType(UML::Class).extension_Web->notEmpty()), WebEnd = memberEnds->select(type.oclIsKindOf(UML::Class) and type.oclAsType(UML::Class).extension_Webpage->notEmpty())in if WebEnd->notEmpty() and WebpageEnd->notEmpty() then WebEnd->first().isNavigable() = true and WebpageEnd->first().isNavigable() = false else false endif`
+![The completed profile](https://github.com/wrwei/Jorvik/blob/master/example.website/screenshot/profile.png)
 
 [1]. https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf  
 [2]. https://www.vogella.com/tutorials/EclipseEMF/article.html  
