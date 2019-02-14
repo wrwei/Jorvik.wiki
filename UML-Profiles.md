@@ -8,9 +8,9 @@ A bit background, you can safely skip if you consider yourself a modelling exper
 
 > A stereotype is defined either as an extension of a UML base metaclass or as a specialization of an existing stereotype. The extension relationship of UML is not an association but a kind of association directed from the stereotype to the extended metaclass. Consequently, the metadata conveyed by the associated the attributes of the stereotype are associated to the extended metaclass in a transparent manner for the metaclass itself. This allows profiles owning the stereotypes to be applied and removed dynamically without modifying the underlying models—a fundamental feature of the profile mechanism.
 
-Read more about UML profile in [1].
+Read more about UML profile in [[1]](https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf).
 
-The participants of the experiment are asked to create a UML profile for the Webpage metamodel mentioned in [2]. For convenience, the metamodel is provided in [3]. 
+The participants of the experiment are asked to create a UML profile for the Webpage metamodel mentioned in [[2]](https://www.vogella.com/tutorials/EclipseEMF/article.html). For convenience, the metamodel is provided in [[3]](https://github.com/wrwei/Jorvik/tree/master/example.website/model). 
 
 In order to create an UML profile for the Webpage metamode, the participants need to
 
@@ -41,10 +41,3 @@ To create the Webpage UML Profile:
 
 The created UML profile should look like the picture shown below (OCL constraints are not shown):  
 ![The completed profile](https://github.com/wrwei/Jorvik/blob/master/example.website/screenshot/profile.png)
-
-
-## Reference:
-
-[[1]](https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf)  
-[[2]](https://www.vogella.com/tutorials/EclipseEMF/article.html)  
-[[3]](https://github.com/wrwei/Jorvik/tree/master/example.website/model)
