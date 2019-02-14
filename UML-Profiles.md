@@ -25,7 +25,7 @@ In order to create an UML profile for the Webpage metamode, the participants nee
 
 
 
-Essential: 
+## Essential: 
 
 To create the Webpage UML Profile:
 1). Metamodel elements Web, Webpage, Category and Article can be identified as extensions of UML::Class, whereas references: +pages (of Web), +article (of Category) and +category (of Webpage) can be identified as extensions of UML::Associations.  
@@ -41,6 +41,8 @@ To create the Webpage UML Profile:
 `let memberEnds = self.base_Association.memberEnd in let WebpageEnd = memberEnds->select(type.oclIsKindOf(UML::Class) and type.oclAsType(UML::Class).extension_Web->notEmpty()), WebEnd = memberEnds->select(type.oclIsKindOf(UML::Class) and type.oclAsType(UML::Class).extension_Webpage->notEmpty())in if WebEnd->notEmpty() and WebpageEnd->notEmpty() then WebEnd->first().isNavigable() = true and WebpageEnd->first().isNavigable() = false else false endif`
 ![The completed profile](https://github.com/wrwei/Jorvik/blob/master/example.website/screenshot/profile.png)
 
+
+## Reference:
 [1]. https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf  
 [2]. https://www.vogella.com/tutorials/EclipseEMF/article.html  
 [3]. https://github.com/wrwei/Jorvik/tree/master/example.website/model
