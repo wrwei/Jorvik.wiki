@@ -12,6 +12,8 @@ Basically an ElementTypesConfiguration model defines, for each element defined i
 
 The ElementTypesConfiguration model conforms to the ElementTypesConfiguration metamodel, which is defined in the Papyrus plug-in org.eclipse.papyrus.infra.types.
 
+**Note: this task should take 90 mins for experience modelers, and can take up to >180 minutes for inexperienced modelers**
+
 ## Essential: 
 
 For the Webpage, you are required to create the ElementTypesConfiguration, there is a generation facility provided by Papyrus but it generates imcomplete models (due to the migration problem caused by Oxygen). 
@@ -33,5 +35,14 @@ you should look for the UML::AssociationBase, which is also a MetamodelTypeConfi
 * Kind: org.eclipse.gmf.runtime.emf.type.core.IHintedType
 * Name: give it a meaningful name
 * Specialised Types: For Class you should look for the "Class Shape", which is a SpecialisationTypeConfiguration; For Association you should look for the "Association Shape". Note: you should also include the SpecialisationTypeConfiguration you created in step 1) in the list.
+4. For each Stereotype, you should create an ApplyStereotypeAdviceConfiguration, its features:
+* Identifier: give it a meaningful identifier
+* Inheritance: none
+* Target: look for the SpecialisationTypeConfiguration you created in Step 1.
+5. Create a StereotypeToApply in your ApplyStereotypeAdviceConfiguration in Step 4), its features:
+* Required Profiles: provide the name of your profile
+* Stereotype Qualified Name, please refer to step 2)
+* Update Name: true
 
+You are done!
 
