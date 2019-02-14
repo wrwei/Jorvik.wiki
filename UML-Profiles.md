@@ -44,6 +44,7 @@ The created UML profile should look like the picture shown below (OCL constraint
 
 
 ## Reference:
-[1]. https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf  
-[2]. https://www.vogella.com/tutorials/EclipseEMF/article.html  
-[3]. https://github.com/wrwei/Jorvik/tree/master/example.website/model
+
+[[1]](https://www.eclipse.org/papyrus/resources/PapyrusUserGuideSeries_AboutUMLProfile_v1.0.0_d20120606.pdf)  
+[[2]](https://www.vogella.com/tutorials/EclipseEMF/article.html)  
+[[3]](https://github.com/wrwei/Jorvik/tree/master/example.website/model)
