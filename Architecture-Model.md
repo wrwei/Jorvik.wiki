@@ -30,11 +30,11 @@ There are a number of things you need to know：
 * Below are some examples for the model rules, owning rules and child rules:
 
 `<modelRules xmi:type="representation:ModelRule" xmi:id="_O_9D0TCBEemejazLoa-CDw" permit="true" elementMultiplicity="1" multiplicity="-1"> `  
-`        <element xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>`
-`</modelRules>  `
+`        <element xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>`  
+`</modelRules>  `  
 `<owningRules xmi:type="representation:OwningRule" xmi:id="_PAAHIDCBEemejazLoa-CDw" permit="true" multiplicity="-1">`  
 `         <element xmi:type="ecore:EClass" href="http://www.eclipse.org/uml2/5.0.0/UML#//Package"/>  `  
 `</owningRules>`  
-`<childRules xmi:type="gmfdiagrepresentation:ChildRule" xmi:id="_PAB8UDCBEemejazLoa-CDw" permit="true"/>`
+`<childRules xmi:type="gmfdiagrepresentation:ChildRule" xmi:id="_PAB8UDCBEemejazLoa-CDw" permit="true"/>`  
 
 Good luck! 😄 
