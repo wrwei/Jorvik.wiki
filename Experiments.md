@@ -11,4 +11,6 @@ Then your own style:
 Then your Creation Command Class:   
 [Task 5](https://github.com/wrwei/Jorvik/wiki/Creation-Command)  
 Well done, good to see that you have not given up, it's time to define your architecture:  
-[Task 6](https://github.com/wrwei/Jorvik/wiki/Architecture-Model)
+[Task 6](https://github.com/wrwei/Jorvik/wiki/Architecture-Model)  
+Finally, you need to implement some extension points  
+[Task 7](https://github.com/wrwei/Jorvik/wiki/Papyrus-Editor-Plugin)  
