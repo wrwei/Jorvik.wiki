@@ -2,7 +2,7 @@ Below are the questions for the Post-Experiment Self Assessment
 [[files/post_intro.png]]
 [[files/post_t1.png]]
 [[files/post_t2.png]]
-[[files/post_t3png]]
+[[files/post_t3.png]]
 [[files/post_t4.png]]
 [[files/post_t5.png]]
 [[files/post_t6.png]]
