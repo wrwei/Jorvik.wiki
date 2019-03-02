@@ -5,9 +5,9 @@ Jorvik is an eclipse based tool which generates a UML profile editor in Papyrus 
 
 Jorvik is developed at the University of York, led by:
 
-Ran Wei
+Ran Wei*
 
-Thanos Zolotas
+Thanos Zolotas*
 
 Horacio Hoyos Rodriguez
 
@@ -16,3 +16,5 @@ Simos Gerasimou
 Dimitris Kolovos
 
 Richard Paige
+
+* Corresponding
