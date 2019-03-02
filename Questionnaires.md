@@ -5,4 +5,4 @@
 
 [Post-Experiment Self Assessment: Questions](files/Post_Experiment_Self_Assessment_Questions.pdf)
 
-[[files/post_intro.png|ALT TEXT]]
+[[files/post_intro.png]]
